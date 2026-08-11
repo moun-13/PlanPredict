@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'screens/main_wrapper.dart';
+import 'screens/login_screen.dart';
 
 void main() {
   runApp(const PlantDocApp());
@@ -16,7 +16,7 @@ class PlantDocApp extends StatelessWidget {
       theme: ThemeData(
         primarySwatch: Colors.green,
       ),
-      home: const MainWrapper(),
+      home: const LoginScreen(),
     );
   }
 }

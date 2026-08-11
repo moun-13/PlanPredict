@@ -4,6 +4,7 @@ import 'history_screen.dart';
 import 'dashboard_screen.dart';
 import 'guide_screen.dart';
 import 'weather_screen.dart';
+import 'profile_screen.dart';
 
 class MainWrapper extends StatefulWidget {
   final int initialIndex;
@@ -29,6 +30,7 @@ class _MainWrapperState extends State<MainWrapper> {
     const DashboardScreen(),
     const GuideScreen(),
     const WeatherScreen(),
+    const ProfileScreen(),
   ];
 
   @override
@@ -82,6 +84,10 @@ class _MainWrapperState extends State<MainWrapper> {
               BottomNavigationBarItem(
                 icon: Icon(Icons.cloud_rounded),
                 label: 'Météo',
+              ),
+              BottomNavigationBarItem(
+                icon: Icon(Icons.person_rounded),
+                label: 'Profil',
               ),
             ],
           ),
